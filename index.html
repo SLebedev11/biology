@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Біологія 2.0 | ДНК • Віруси • Мозок • Екологія</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: #eaf7e6;
+            color: #1a3f2c;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+        }
+        /* header */
+        .hero {
+            background: linear-gradient(135deg, #115533, #2a7a3b);
+            color: white;
+            padding: 2.5rem 2rem;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+        }
+        .hero p {
+            font-size: 1.3rem;
+            opacity: 0.9;
+        }
+        /* навігація */
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            background: #1b5336;
+            gap: 0.5rem;
+            padding: 0.8rem;
+        }
+        .nav-links a {
+            background: #2d6e47;
+            color: white;
+            padding: 0.7rem 1.6rem;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 40px;
+            transition: all 0.2s;
+        }
+        .nav-links a:hover {
+            background: #ffae5a;
+            color: #173e2a;
+            transform: scale(1.02);
+        }
+        section {
+            padding: 2.5rem 2rem;
+            border-bottom: 1px solid #cde2ca;
+        }
+        h2 {
+            font-size: 2.3rem;
+            color: #1a6e3a;
+            margin-bottom: 1.5rem;
+            border-left: 10px solid #47b349;
+            padding-left: 20px;
+        }
+        h3 {
+            font-size: 1.7rem;
+            margin: 1.8rem 0 0.8rem 0;
+            color: #2a6b41;
+        }
+        .img-holder {
+            text-align: center;
+            margin: 1.8rem 0;
+        }
+        img {
+            max-width: 100%;
+            border-radius: 28px;
+            box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+            border: 1px solid #bdddb3;
+            max-height: 380px;
+            object-fit: cover;
+        }
+        /* картки для фактів */
+        .facts-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.8rem;
+            margin: 2rem 0;
+            justify-content: center;
+        }
+        .fact-card {
+            background: #fefcf0;
+            flex: 1 1 260px;
+            padding: 1.5rem 1.2rem;
+            border-radius: 32px;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+            transition: transform 0.2s, box-shadow 0.2s;
+            border-bottom: 4px solid #66bb6a;
+            cursor: default;
+        }
+        .fact-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 28px rgba(0,0,0,0.15);
+            background: #fffff5;
+        }
+        .fact-icon {
+            font-size: 2.8rem;
+            display: block;
+            margin-bottom: 0.8rem;
+        }
+        .fact-title {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #135e32;
+            margin-bottom: 0.6rem;
+        }
+        .fact-text {
+            font-size: 1rem;
+            color: #2f4d3a;
+        }
+        .grid-2col {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin: 1.5rem 0;
+        }
+        .info-card {
+            background: #f4faf2;
+            flex: 1;
+            padding: 1.2rem;
+            border-radius: 24px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .fun-fact-block {
+            background: #fef2d6;
+            border-left: 8px solid #f9a825;
+            padding: 1rem 1.8rem;
+            border-radius: 28px;
+            margin: 1.8rem 0;
+        }
+        footer {
+            background: #0e3825;
+            color: #cfe3cd;
+            text-align: center;
+            padding: 1.6rem;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 700px) {
+            section {
+                padding: 1.5rem;
+            }
+            h2 {
+                font-size: 1.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <h1>🌿 Біологія: від генів до біосфери</h1>
+        <p>ДНК, віруси, нейрони, зміна клімату — повний гід для проєкту</p>
+    </div>
+    <div class="nav-links">
+        <a href="#dna">🧬 Генетика & ДНК</a>
+        <a href="#viruses">🦠 Віруси & Імунітет</a>
+        <a href="#brain">🧠 Мозок & Нейрони</a>
+        <a href="#ecology">🌍 Екологія & Клімат</a>
+    </div>
+
+    <!-- 1. ДНК І ГЕНЕТИКА -->
+    <section id="dna">
+        <h2>🧬 1. ДНК і генетика: код життя</h2>
+        <p><strong>ДНК (дезоксирибонуклеїнова кислота)</strong> — головна молекула спадковості. Її структуру у вигляді подвійної спіралі в 1953 році розшифрували Джеймс Вотсон і Френсіс Крік, використовуючи рентгенограми Розалінд Франклін.</p>
+        <p>Гени — це фрагменти ДНК, які кодують білки. У людини близько <strong>20 000 генів</strong>, але лише 1,5% ДНК кодує білки — решта регуляторна. Мутації — випадкові зміни нуклеотидної послідовності. Вони бувають нейтральні, шкідливі (спадкові хвороби) або дуже рідко — корисні (еволюція).</p>
+        
+        <h3>🧫 Ключові поняття</h3>
+        <div class="grid-2col">
+            <div class="info-card"><strong>🧬 Наслідуваність:</strong> дитина отримує 50% ДНК від батька і 50% від матері. Ознаки передаються через алелі — різні версії генів.</div>
+            <div class="info-card"><strong>⚙ Мутації:</strong> точкові (один нуклеотид) або хромосомні. Приклад: мутація в гені HBB спричиняє серпоподібноклітинну анемію.</div>
+            <div class="info-card"><strong>🧪 Генетичні хвороби:</strong> муковісцидоз, хвороба Гантінгтона, гемофілія. Деякі виявляються після народження.</div>
+        </div>
+
+        <h3>🐏 Клонування та CRISPR</h3>
+        <p>Вівця Доллі (1996) — перший ссавець, клонований із соматичної клітини. Сучасний прорив — <strong>CRISPR/Cas9</strong>, молекулярні «ножиці», які дозволяють редагувати гени з високою точністю. Вже проводять випробування для лікування серпоподібноклітинної анемії та деяких форм сліпоти.</p>
+        
+        <!-- картки-факти -->
+        <div class="facts-grid">
+            <div class="fact-card"><span class="fact-icon">🧬</span><div class="fact-title">Довжина ДНК</div><div class="fact-text">Усі молекули ДНК однієї людини, витягнуті в лінію, сягають від Землі до Сонця і назад — понад 600 разів.</div></div>
+            <div class="fact-card"><span class="fact-icon">🧬</span><div class="fact-title">Спільні гени</div><div class="fact-text">Ми ділимо ≈60% генів із бананом, 98,8% — із шимпанзе та 99,9% ДНК з іншою людиною.</div></div>
+            <div class="fact-card"><span class="fact-icon">🧬</span><div class="fact-title">Епігенетика</div><div class="fact-text">Навколишнє середовище може вмикати/вимикати гени без зміни самої ДНК (стрес, дієта).</div></div>
+            <div class="fact-card"><span class="fact-icon">🧬</span><div class="fact-title">Генетичне тестування</div><div class="fact-text">24andMe, Nebula Genomics дозволяють дізнатися про походження та схильності до хвороб.</div></div>
+        </div>
+        <div class="fun-fact-block">🌟 Цікаво: 8% людського геному складається з ретровірусних послідовностей — «скам'янілостей» давніх вірусних інфекцій.</div>
+    </section>
+
+    <!-- 2. ВІРУСИ ТА ІМУНІТЕТ -->
+    <section id="viruses">
+        <h2>🦠 2. Вірусологія та імунна система</h2>
+        <p><strong>Вірус</strong> — неклітинна форма, що складається з РНК або ДНК у білковому капсиді. Не здатний розмножуватися самостійно — використовує клітину-хазяїна. Розміри: 20–300 нм. Приклади: грип, ВІЛ, COVID-19, вірус Ебола.</p>
+        <p><strong>Як вірус атакує?</strong> Прикріплюється до рецептора на клітині → проникає всередину → вбудовує свій геном → змушує клітину створювати сотні нових вірусів → клітина гине (лізис).</p>
+        
+        <h3>🛡️ Імунітет: вроджений та адаптивний</h3>
+        <div class="grid-2col">
+            <div class="info-card"><strong>🛡️ Вроджений:</strong> шкіра, слизові, фагоцити (макрофаги), запалення. Працює одразу.</div>
+            <div class="info-card"><strong>🎯 Адаптивний:</strong> Т-кілери, В-лімфоцити (виробляють антитіла). Формує імунну пам'ять на роки.</div>
+        </div>
+        <p><strong>Вакцини</strong> тренують імунітет без хвороби. Перша вакцинація — Едвард Дженнер (1796, віспа). Сьогодні мРНК-вакцини (проти COVID-19) навчають клітини виробляти вірусний білок.</p>
+        
+        <div class="facts-grid">
+            <div class="fact-card"><span class="fact-icon">🦠</span><div class="fact-title">Пандемія грипу 1918</div><div class="fact-text">«Іспанка» заразила 500 млн людей, забрала 50–100 млн життів — більше, ніж Перша світова війна.</div></div>
+            <div class="fact-card"><span class="fact-icon">🦠</span><div class="fact-title">Бактеріофаги</div><div class="fact-text">Віруси, що полюють на бактерій. Використовуються у фаготерапії проти стійких супербактерій.</div></div>
+            <div class="fact-card"><span class="fact-icon">🦠</span><div class="fact-title">ВІЛ та імунітет</div><div class="fact-text">ВІЛ вражає CD4+ Т-лімфоцити, роблячи людину беззахисною перед опортуністичними інфекціями.</div></div>
+            <div class="fact-card"><span class="fact-icon">🦠</span><div class="fact-title">Вірусні зоонози</div><div class="fact-text">70% нових вірусів (Ебола, Ніпах, COVID-19) переходять від тварин до людей через втрату середовищ існування.</div></div>
+        </div>
+        <div class="fun-fact-block">💡 Факт: вірусів на Землі більше, ніж зірок у Всесвіті (≈10³¹ вірусних частинок). Якщо вишикувати їх у ряд, вони простягнуться на 200 млн світлових років.</div>
+    </section>
+
+    <!-- 3. МОЗОК І НЕРВОВА СИСТЕМА -->
+    <section id="brain">
+        <h2>🧠 3. Нейробіологія: мозок, пам'ять, емоції</h2>
+        <p>Людський мозок важить ~1,4 кг, складається з <strong>86 млрд нейронів</strong> і такої ж кількості гліальних клітин. Частки: лобова (мислення, особистість), тім'яна (відчуття), скронева (слух, пам'ять), потилична (зір). Мозочок відповідає за координацію, гіпокамп — за довготривалу пам'ять.</p>
+        <p><strong>Нейрони</strong> передають сигнали через синапси за допомогою нейромедіаторів (дофамін — винагорода, серотонін — настрій, норадреналін — увага). Швидкість імпульсу до 120 м/с.</p>
+
+        <h3>💭 Пам'ять, сон, рефлекси</h3>
+        <div class="grid-2col">
+            <div class="info-card"><strong>📚 Пам'ять:</strong> сенсорна → короткотривала (робоча) → довготривала (консолідується під час сну). Гіпокамп критичний для фактів.</div>
+            <div class="info-card"><strong>😴 Сон:</strong> фаза повільного сну (відновлення) та швидкого (REM, сни). Без сну страждає імунітет та пам'ять.</div>
+            <div class="info-card"><strong>🦵 Рефлекси:</strong> дуга рефлексу проходить через спинний мозок (колінний, відсмикування від болю). Мозок отримує сигнал після реакції.</div>
+        </div>
+
+        <div class="facts-grid">
+            <div class="fact-card"><span class="fact-icon">🧠</span><div class="fact-title">Енергія мозку</div><div class="fact-text">Мозок споживає 20% кисню та глюкози, хоча становить лише 2% маси тіла.</div></div>
+            <div class="fact-card"><span class="fact-icon">🧠</span><div class="fact-title">Нейропластичність</div><div class="fact-text">Мозок змінює зв'язки протягом життя. Музиканти мають більшу моторну кору, водії таксі — збільшений гіпокамп.</div></div>
+            <div class="fact-card"><span class="fact-icon">🧠</span><div class="fact-title">Дзеркальні нейрони</div><div class="fact-text">Відповідають за емпатію та навчання через наслідування («нейрони співпереживання»).</div></div>
+            <div class="fact-card"><span class="fact-icon">🧠</span><div class="fact-title">Емоції: мигдалеподібне тіло</div><div class="fact-text">Швидко обробляє страх і агресію. У разі ураження — людина втрачає відчуття небезпеки.</div></div>
+        </div>
+        <div class="fun-fact-block">⚡ Блискавка: загальна довжина мієлінізованих аксонів мозку — близько 150 000 км, цього достатньо, щоб чотири рази обернути Землю навколо екватора.</div>
+    </section>
+
+    <!-- 4. ЕКОЛОГІЯ ТА КЛІМАТ -->
+    <section id="ecology">
+        <h2>🌎 4. Екологія, зміна клімату, збереження планети</h2>
+        <p><strong>Екосистеми</strong> — функціональні єдності живих організмів та середовища (ліси, океани, пустелі). Людство за останні 50 років змінило 75% суші та 66% океану. <strong>Глобальне потепління</strong> спричинене викидами CO₂, метану, N₂O. Середня температура зросла на 1,2°C з доіндустріальної доби.</p>
+        
+        <h3>⚠️ Наслідки та рішення</h3>
+        <div class="grid-2col">
+            <div class="info-card"><strong>🐾 Вимирання видів:</strong> за даними МСОП, під загрозою 1 млн видів. Амурський тигр (менше 550 особин), панда (1800), яванський носоріг (≈70).</div>
+            <div class="info-card"><strong>♻️ Переробка відходів:</strong> пластик розкладається 400+ років. Людство виробляє 380 млн тонн пластику щороку, лише 9% переробляється.</div>
+            <div class="info-card"><strong>🌱 Відновлювана енергія:</strong> сонячна, вітрова, гідро — зменшують викиди. Данія отримує 50% електрики від вітру, Коста-Рика — 98% з ВДЕ.</div>
+        </div>
+        
+        <div class="facts-grid">
+            <div class="fact-card"><span class="fact-icon">🌡️</span><div class="fact-title">Парниковий ефект</div><div class="fact-text">Без нього середня температура була б -18°C. Але через надлишок CO₂ (427 ppm) ми маємо аномалії.</div></div>
+            <div class="fact-card"><span class="fact-icon">🏝️</span><div class="fact-title">Підвищення рівня моря</div><div class="fact-text">Танення льодовиків — +3,6 мм/рік. Під загрозою Бангладеш, Мальдіви, Венеція.</div></div>
+            <div class="fact-card"><span class="fact-icon">🔥</span><div class="fact-title">Мегапожежі</div><div class="fact-text">Австралія 2019, Каліфорнія, Сибір — через посухи кількість пожеж зросла в 4 рази за 40 років.</div></div>
+            <div class="fact-card"><span class="fact-icon">🌱</span><div class="fact-title">Відновлення природи</div><div class="fact-text">Трильйон дерев, відновлення торфовищ та мангрів — дешевий спосіб зв'язати вуглець.</div></div>
+        </div>
+        <div class="fun-fact-block">🌿 Що можеш зробити ти: сортувати сміття, їсти менше червоного м'яса (тваринництво дає 14,5% викидів), економити воду, висаджувати рослини. Кліматична криза — спільний виклик.</div>
+        <p style="margin-top: 1rem;"><strong>Висновок:</strong> біологія — це наука про життя в усіх масштабах: від молекули ДНК до біосфери. Розуміння цих процесів допомагає лікувати хвороби, створювати вакцини, досліджувати мозок і рятувати планету.</p>
+    </section>
+
+    <footer>
+        🌱 Проєкт з біології — ДНК, віруси, мозок, екологія.
+    </footer>
+</div>
+</body>
+</html>
